@@ -2,7 +2,7 @@
   "lifePrice": 40,
   "levelCoins": 20,
   "lifeRefillMinutes": 15,
-  "levelsWithoutAds": 10,
+  "levelsWithoutAds": 3,
   "winsBetweenAds": 3,
   "minutesBetweenAds": 3
 }

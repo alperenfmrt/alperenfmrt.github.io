@@ -3,6 +3,6 @@
   "levelCoins": 20,
   "lifeRefillMinutes": 15,
   "levelsWithoutAds": 3,
-  "winsBetweenAds": 3,
+  "winsBetweenAds": 2,
   "minutesBetweenAds": 3
 }
